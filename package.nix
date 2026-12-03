@@ -5,7 +5,7 @@
 }:
 
 let
-  version = "18.25.1";
+  version = "18.26.0";
 
   targetTriple = {
     "aarch64-darwin" = "aarch64-apple-darwin";
@@ -17,15 +17,15 @@ let
   platformSources = {
     "aarch64-darwin" = fetchurl {
       url = "https://github.com/atuinsh/atuin/releases/download/v${version}/atuin-aarch64-apple-darwin.tar.gz";
-      sha256 = "0k2jmij9gqmd5n79nghg6hr4lpxx1bdyxqwcw16n8p559pklmnf2";
+      sha256 = "15qwvnmvj82p92waz8ysm9v3mcyiaipkgifkpyq5198ysrp52ffk";
     };
     "x86_64-linux" = fetchurl {
       url = "https://github.com/atuinsh/atuin/releases/download/v${version}/atuin-x86_64-unknown-linux-musl.tar.gz";
-      sha256 = "004y9r2chz2whw3gdfml9h2dyxipw528aacjp54izaasimc9gg7j";
+      sha256 = "07qwwjh74ayj6g4afp6znrwwal3cbiqg8s0wf8hkwz32imngqp9s";
     };
     "aarch64-linux" = fetchurl {
       url = "https://github.com/atuinsh/atuin/releases/download/v${version}/atuin-aarch64-unknown-linux-musl.tar.gz";
-      sha256 = "0psmjiw6yqw1fhpmc29vx0vi53dvapazng83r9gg2274bf8zysm7";
+      sha256 = "04drljxmxlzaam5zh9ync9njbh1bk153llxrb9f6f8lrhd29d1h0";
     };
   };
 

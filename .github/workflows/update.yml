@@ -63,7 +63,7 @@ jobs:
     - name: Create Pull Request
       if: steps.check.outputs.update_needed == 'true'
       id: create-pr
-      uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8
+      uses: peter-evans/create-pull-request@9f65713476493cc4f5e5936bffc153e912e103d6 # v8
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
         commit-message: "chore: update atuin to version ${{ steps.check.outputs.new_version }}"
